@@ -223,3 +223,5 @@ Tables: `results/robust/`.
   0.860; with 692 deaths under investigation counted as deaths 0.859; adverse scenario (4,359
   extra deaths unrelated to score) 0.757.
 - F4: 2,766 deaths, 28 parameters, 99 events per parameter; heuristic shrinkage 0.996.
+
+## Descriptive additions (2026-12-28, post hoc): Table 1 by cohort; score AUC by recorded race/colour.
