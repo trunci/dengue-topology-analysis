@@ -1,0 +1,22 @@
+{
+ "dev_excluded_records": 4549,
+ "dev_excluded_deaths": 8,
+ "F4_parameters": 28,
+ "F4_dev_deaths": 2766,
+ "F4_events_per_parameter": 98.78571428571429,
+ "F4_LR_chi2": 7270.37453576291,
+ "F4_heuristic_shrinkage": 0.9961487541168246,
+ "F3_share_without_outcome": 0.16757171924643,
+ "F3_auc_complete_case": 0.8604131787149307,
+ "F3_auc_ipw": 0.8598173811623847,
+ "F3_ipw_weight_max": 20.0,
+ "F3_deaths_under_investigation": 692,
+ "F3_auc_code4_as_death": 0.8592492968840586,
+ "F3_auc_adverse_scenario": 0.7573973151506633,
+ "F3_adverse_extra_deaths": 4359.051815583854,
+ "F2_auc_age_bands": 0.8597328307472927,
+ "F2_auc_age_spline": 0.862965259688111,
+ "F2_diff": 0.0032324289408183215,
+ "F2_diff_lo": 0.002698723700649114,
+ "F2_diff_hi": 0.003752997505117722
+}

@@ -198,3 +198,28 @@ analyses on the 2022–2026 seasons and are to be reported as post hoc.
   negative from 5 per 1,000.
 - R4: AUC 0.800 (Northeast) to 0.878 (South); observed/expected deaths 0.75 to 1.54.
 Tables: `results/robust/`.
+
+## Further post hoc analyses (added 2026-12-28, written before running)
+- **F1 cleaned score.** Redevelop on 2015–2021 without records ticking ≥ 5 of 7 comorbidities
+  (suspected data-entry artefact). Report its table and validation next to the pre-specified
+  score. Proposed as the published version only if AUC and calibration are not worse.
+- **F2 exact age.** Same model with a linear spline of age in years (knots 1, 5, 15, 30, 45, 60,
+  75, 85) instead of seven bands; difference in validation AUC.
+- **F3 missing outcomes.** Describe who lacks an outcome; AUC with inverse-probability weights
+  for having a known outcome; AUC counting "death under investigation" (code 4) as death; an
+  adverse scenario in which patients without outcome die at twice the predicted rate,
+  independently of score.
+- **F4 sample size.** Events per parameter and heuristic shrinkage factor.
+
+### Outcomes of F1–F4 (2026-12-28)
+- F1: cleaned score AUC 0.860 vs 0.860 (difference −0.0007, CI −0.0014 to 0.0001). Calibration on
+  all validation patients is worse (slope 0.79, observed/expected 0.80) because the 0.11% of
+  records ticking ≥ 5 comorbidities receive very high predicted risk; without them slope 0.94,
+  observed/expected 0.98. By the stated rule the cleaned score does not replace the pre-specified
+  one unless such records are screened out at input.
+- F2: age spline +0.003 AUC (CI 0.0027–0.0038). Bands kept.
+- F3: 16.8% without outcome, concentrated in inconclusive/unclassified cases (97% missing) and
+  not related to score band (83% known in every band). AUC with inverse-probability weights
+  0.860; with 692 deaths under investigation counted as deaths 0.859; adverse scenario (4,359
+  extra deaths unrelated to score) 0.757.
+- F4: 2,766 deaths, 28 parameters, 99 events per parameter; heuristic shrinkage 0.996.
