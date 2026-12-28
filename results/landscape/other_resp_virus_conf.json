@@ -1,0 +1,44 @@
+{
+ "cohort": "other_resp_virus",
+ "conf_n": 259266,
+ "conf_known": 246673,
+ "conf_deaths": 6585,
+ "lethality": 0.026695260527094575,
+ "auc_additive": 0.8609538635504618,
+ "auc_additive_ci": [
+  0.8555602146575964,
+  0.8655017402155679
+ ],
+ "auc_simple": 0.8023508812397743,
+ "auc_boosting": 0.8615079542335363,
+ "gain_over_simple": 0.0586029823106875,
+ "gain_ci": [
+  0.05399109564167055,
+  0.0632347560058276
+ ],
+ "gap_boosting_minus_additive": 0.0005540906830745485,
+ "gap_ci": [
+  -0.0013509026353497795,
+  0.0025298487452344643
+ ],
+ "min_season_auc": 0.8410622024467874,
+ "calibration_slope": 1.0365041140549087,
+ "observed_over_expected": 0.7759421538166973,
+ "K_flex": 2,
+ "K_add": 1,
+ "flagged": true,
+ "modes": 2,
+ "modes_L1": 2,
+ "L2_all_pairs_distinct": true,
+ "pairs": [
+  {
+   "a": 0,
+   "b": 1,
+   "max_diff": 1.0,
+   "item": "age_under15"
+  }
+ ],
+ "mode_share_of_deaths": 0.5261958997722095,
+ "mode_share_of_patients": 0.08500536128917792,
+ "L3_prediction_met": false
+}

@@ -1,0 +1,37 @@
+{
+ "cohort": "influenza",
+ "conf_n": 104008,
+ "conf_known": 98025,
+ "conf_deaths": 9655,
+ "lethality": 0.0984952818158633,
+ "auc_additive": 0.827628597382586,
+ "auc_additive_ci": [
+  0.8236500627716351,
+  0.8311995684385648
+ ],
+ "auc_simple": 0.7580774856341449,
+ "auc_boosting": 0.8263766206619021,
+ "gain_over_simple": 0.06955111174844109,
+ "gain_ci": [
+  0.06600918868476542,
+  0.07312970946052356
+ ],
+ "gap_boosting_minus_additive": -0.0012519767206838894,
+ "gap_ci": [
+  -0.002441333123312922,
+  0.0001390849742067355
+ ],
+ "min_season_auc": 0.8145129140725579,
+ "calibration_slope": 1.068337410501882,
+ "observed_over_expected": 0.7645555223773935,
+ "K_flex": 1,
+ "K_add": 1,
+ "flagged": false,
+ "modes": 1,
+ "modes_L1": 1,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.2062143966856551,
+ "mode_share_of_patients": 0.05436120298438581,
+ "L3_prediction_met": null
+}

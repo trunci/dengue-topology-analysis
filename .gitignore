@@ -1,1 +1,11 @@
 *.csv
+.venv/
+data/
+*.dbf
+*.dbc
+*.zip
+__pycache__/
+.DS_Store
+!results/**/*.csv
+*.pkl
+results/**/*.parquet

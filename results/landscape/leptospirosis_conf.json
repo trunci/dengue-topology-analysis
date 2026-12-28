@@ -1,0 +1,44 @@
+{
+ "cohort": "leptospirosis",
+ "conf_n": 23635,
+ "conf_known": 21008,
+ "conf_deaths": 2190,
+ "lethality": 0.10424600152322924,
+ "auc_additive": 0.8110123601661869,
+ "auc_additive_ci": [
+  0.8025508291982009,
+  0.820991185470058
+ ],
+ "auc_simple": 0.632795217927458,
+ "auc_boosting": 0.8135524449290997,
+ "gain_over_simple": 0.17821714223872898,
+ "gain_ci": [
+  0.16591783599878773,
+  0.19007290453689246
+ ],
+ "gap_boosting_minus_additive": 0.0025400847629127865,
+ "gap_ci": [
+  -0.00013898041870850084,
+  0.004907327194755872
+ ],
+ "min_season_auc": 0.7798476791806391,
+ "calibration_slope": 0.9222514189706084,
+ "observed_over_expected": 0.8750152152209693,
+ "K_flex": 2,
+ "K_add": 2,
+ "flagged": false,
+ "modes": 2,
+ "modes_L1": 2,
+ "L2_all_pairs_distinct": true,
+ "pairs": [
+  {
+   "a": 0,
+   "b": 1,
+   "max_diff": 0.9986366734832992,
+   "item": "CLI_HEMOPU"
+  }
+ ],
+ "mode_share_of_deaths": 0.2808219178082192,
+ "mode_share_of_patients": 0.07895070869473239,
+ "L3_prediction_met": null
+}

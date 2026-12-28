@@ -1,0 +1,12 @@
+{
+  "disease": "chikungunya",
+  "outcome": "death",
+  "overall_risk_per_1000": 1.054892061937234,
+  "modes": 2,
+  "modes_meeting_E1": 2,
+  "A1_E1_all_modes": true,
+  "A1_E2": true,
+  "positive": true,
+  "share_of_events_in_modes": 0.28720238095238093,
+  "patient_share_in_modes": 0.028137533585140765
+}

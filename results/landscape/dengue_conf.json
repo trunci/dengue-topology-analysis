@@ -1,0 +1,37 @@
+{
+ "cohort": "dengue",
+ "conf_n": 11486073,
+ "conf_known": 9561332,
+ "conf_deaths": 10827,
+ "lethality": 0.001132373606522606,
+ "auc_additive": 0.8597335971201887,
+ "auc_additive_ci": [
+  0.8558813636492117,
+  0.8634353872177563
+ ],
+ "auc_simple": 0.7936032990949594,
+ "auc_boosting": 0.8693787424193027,
+ "gain_over_simple": 0.0661302980252293,
+ "gain_ci": [
+  0.06226818798382062,
+  0.07004549036815536
+ ],
+ "gap_boosting_minus_additive": 0.009645145299113977,
+ "gap_ci": [
+  0.008101555905172985,
+  0.011125791789911618
+ ],
+ "min_season_auc": 0.8175125021964704,
+ "calibration_slope": 0.947814819829172,
+ "observed_over_expected": 0.9850479062243693,
+ "K_flex": 1,
+ "K_add": 1,
+ "flagged": false,
+ "modes": 1,
+ "modes_L1": 1,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.5502909393183707,
+ "mode_share_of_patients": 0.09038450304120477,
+ "L3_prediction_met": null
+}

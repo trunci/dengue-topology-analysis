@@ -1,0 +1,16 @@
+{
+  "disease": "dengue",
+  "outcome": "death",
+  "p0_dev": 0.0008246121997290645,
+  "modes": 1,
+  "modes_by_multiplier": {
+    "3.0": 1,
+    "5.0": 1,
+    "10.0": 1
+  },
+  "lattice_profiles": 11515,
+  "lattice_patient_share": 0.9254232261706444,
+  "high_risk_patient_share": 0.018238151443617213,
+  "persistent_peaks_in_high_region": 13,
+  "ari_modes_vs_kmeans": NaN
+}

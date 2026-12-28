@@ -1,0 +1,37 @@
+{
+ "cohort": "meningitis",
+ "conf_n": 98921,
+ "conf_known": 84427,
+ "conf_deaths": 10810,
+ "lethality": 0.1280396081822166,
+ "auc_additive": 0.7811050177860694,
+ "auc_additive_ci": [
+  0.7767408761041564,
+  0.7852168423994196
+ ],
+ "auc_simple": 0.6883944789277836,
+ "auc_boosting": 0.7916126647033336,
+ "gain_over_simple": 0.09271053885828584,
+ "gain_ci": [
+  0.0882330969026707,
+  0.0975320787743147
+ ],
+ "gap_boosting_minus_additive": 0.010507646917264135,
+ "gap_ci": [
+  0.009148431184570979,
+  0.011989270618882332
+ ],
+ "min_season_auc": 0.733368336950256,
+ "calibration_slope": 0.8274528565821596,
+ "observed_over_expected": 0.9995609935645131,
+ "K_flex": 1,
+ "K_add": 1,
+ "flagged": false,
+ "modes": 1,
+ "modes_L1": 1,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.24588344125809436,
+ "mode_share_of_patients": 0.07020753934958199,
+ "L3_prediction_met": null
+}

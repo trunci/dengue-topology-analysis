@@ -1,0 +1,37 @@
+{
+ "cohort": "leishmaniasis",
+ "conf_n": 14908,
+ "conf_known": 10901,
+ "conf_deaths": 1232,
+ "lethality": 0.11301715438950555,
+ "auc_additive": 0.7458932886329721,
+ "auc_additive_ci": [
+  0.7329353946885901,
+  0.761129819031262
+ ],
+ "auc_simple": 0.673413652615871,
+ "auc_boosting": 0.7371458758947124,
+ "gain_over_simple": 0.07247963601710106,
+ "gain_ci": [
+  0.059876074887857435,
+  0.08594357178454219
+ ],
+ "gap_boosting_minus_additive": -0.008747412738259741,
+ "gap_ci": [
+  -0.015207226102671775,
+  -0.0022207595107008636
+ ],
+ "min_season_auc": 0.7158197204266183,
+ "calibration_slope": 0.8636729942200067,
+ "observed_over_expected": 0.9953683295137667,
+ "K_flex": 1,
+ "K_add": 3,
+ "flagged": false,
+ "modes": 1,
+ "modes_L1": 1,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.2215909090909091,
+ "mode_share_of_patients": 0.0662060638583311,
+ "L3_prediction_met": null
+}

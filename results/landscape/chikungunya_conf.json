@@ -1,0 +1,37 @@
+{
+ "cohort": "chikungunya",
+ "conf_n": 770430,
+ "conf_known": 637032,
+ "conf_deaths": 672,
+ "lethality": 0.001054892061937234,
+ "auc_additive": 0.8720921378266719,
+ "auc_additive_ci": [
+  0.8555828007081436,
+  0.8860863034334223
+ ],
+ "auc_simple": 0.7932098160033704,
+ "auc_boosting": 0.8689001810239936,
+ "gain_over_simple": 0.07888232182330157,
+ "gain_ci": [
+  0.06313210511969887,
+  0.09338083576284366
+ ],
+ "gap_boosting_minus_additive": -0.003191956802678364,
+ "gap_ci": [
+  -0.009420972520500179,
+  0.004643480070659612
+ ],
+ "min_season_auc": 0.8130189935284665,
+ "calibration_slope": 0.93889661199021,
+ "observed_over_expected": 0.6842781269260416,
+ "K_flex": 1,
+ "K_add": 2,
+ "flagged": false,
+ "modes": 1,
+ "modes_L1": 1,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.43005952380952384,
+ "mode_share_of_patients": 0.06359954830419376,
+ "L3_prediction_met": null
+}

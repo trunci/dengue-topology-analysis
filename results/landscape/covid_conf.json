@@ -1,0 +1,37 @@
+{
+ "cohort": "covid",
+ "conf_n": 332595,
+ "conf_known": 308005,
+ "conf_deaths": 78939,
+ "lethality": 0.25629129397250044,
+ "auc_additive": 0.7257347405041833,
+ "auc_additive_ci": [
+  0.7235931426109342,
+  0.7275119264822628
+ ],
+ "auc_simple": 0.6665871404341567,
+ "auc_boosting": 0.7196849477181401,
+ "gain_over_simple": 0.05914760007002662,
+ "gain_ci": [
+  0.05793644763083273,
+  0.060562685773652036
+ ],
+ "gap_boosting_minus_additive": -0.006049792786043229,
+ "gap_ci": [
+  -0.006706134294485605,
+  -0.005420461168394658
+ ],
+ "min_season_auc": 0.717722896856493,
+ "calibration_slope": 0.8477082683406285,
+ "observed_over_expected": 0.683022205790427,
+ "K_flex": 1,
+ "K_add": 1,
+ "flagged": false,
+ "modes": 1,
+ "modes_L1": 1,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.15157273337640456,
+ "mode_share_of_patients": 0.07473353477953668,
+ "L3_prediction_met": null
+}

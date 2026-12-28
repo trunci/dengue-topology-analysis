@@ -1,0 +1,16 @@
+{
+  "disease": "chikungunya",
+  "outcome": "death",
+  "p0_dev": 0.001225031057125392,
+  "modes": 2,
+  "modes_by_multiplier": {
+    "3.0": 2,
+    "5.0": 2,
+    "10.0": 1
+  },
+  "lattice_profiles": 2779,
+  "lattice_patient_share": 0.8253615675115225,
+  "high_risk_patient_share": 0.01917764676500193,
+  "persistent_peaks_in_high_region": 2,
+  "ari_modes_vs_kmeans": 0.9734934802679405
+}

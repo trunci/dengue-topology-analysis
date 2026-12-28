@@ -1,0 +1,37 @@
+{
+ "cohort": "spotted_fever",
+ "conf_n": 2051,
+ "conf_known": 1886,
+ "conf_deaths": 492,
+ "lethality": 0.2608695652173913,
+ "auc_additive": 0.9046975423125824,
+ "auc_additive_ci": [
+  0.8859757976020686,
+  0.9190139435124265
+ ],
+ "auc_simple": 0.5663579976904504,
+ "auc_boosting": 0.895939041886832,
+ "gain_over_simple": 0.338339544622132,
+ "gain_ci": [
+  0.30383480241972904,
+  0.3719094975056953
+ ],
+ "gap_boosting_minus_additive": -0.008758500425750326,
+ "gap_ci": [
+  -0.016602362959010953,
+  -0.0015232348799837918
+ ],
+ "min_season_auc": 0.8724115960496973,
+ "calibration_slope": 1.1562637140734628,
+ "observed_over_expected": 0.8790730668335867,
+ "K_flex": 0,
+ "K_add": 0,
+ "flagged": false,
+ "modes": 0,
+ "modes_L1": 0,
+ "L2_all_pairs_distinct": null,
+ "pairs": [],
+ "mode_share_of_deaths": 0.0,
+ "mode_share_of_patients": 0.0,
+ "L3_prediction_met": null
+}
