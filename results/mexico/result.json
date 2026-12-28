@@ -1,0 +1,19 @@
+{
+ "records": 1281077,
+ "valid_age_sex_outcome": 1281056,
+ "not_discarded": 991775,
+ "male_code": 2,
+ "deaths_all": 5331,
+ "deaths_not_discarded": 2427,
+ "M1": false,
+ "M2": true,
+ "M3": true,
+ "mexico_comorbidity_prevalence": {
+  "DIABETES": 0.0221,
+  "HIPERTENSA": 0.0186,
+  "RENAL": 0.002,
+  "HEPATOPAT": 0.0006,
+  "ACIDO_PEPT": 0.0006
+ },
+ "mexico_lethality_pct": 0.24471276247132667
+}
