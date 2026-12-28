@@ -3,13 +3,13 @@
 > **Branch `update-2026-data` (December 2026).** This branch adds a second line of work on top of
 > the original network analysis described below:
 >
-> - `paper/BRIEF.md` — everything needed to write the new paper: a point score for death from
->   dengue using only notification-form items, developed on 2015–2021 and validated on 2022–2026.
+> - A point score for death from dengue using only notification-form items, developed on
+>   2015–2021 and validated on 2022–2026 (manuscript in preparation, not in this repository).
 > - `results/*/PROTOCOL.md` — analysis plans, pass marks, every deviation and outcome, including
 >   the negative results (forecasting, Mapper phenotypes, topology as an interaction test).
 > - `arbotopo/` — code. `fetch_data.py` and `fetch_more.sh` download the public data.
 > - The original pipeline does not reproduce the preprint's headline correlations on probable
->   cases; see `results/legacy_method/` and the brief.
+>   cases; see `results/legacy_method/`.
 >
 > The analysis plans were not registered; they were first made public with this branch.
 
